@@ -1,0 +1,8 @@
+{
+  "name": "EcoSphere",
+  "description": "AI-driven mobile platform connecting local communities for environmental action.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
